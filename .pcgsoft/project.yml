@@ -18,7 +18,7 @@ project:
   category: open-source
   status: complete
   statusLabel: Completed hackathon reference implementation
-  summary: "A demonstration web console that makes the boundary around an AI agent visible to a person: each request is shown as allowed, held for someone's approval, or refused, and the outcome is recorded. It is a completed hackathon reference build, so it demonstrates the pattern on one fixed document rather than offering a service."
+  summary: "A demonstration console that makes the boundary around an AI agent visible to a person: each request is shown as allowed, held for someone’s approval, or refused, and the outcome is recorded. A completed hackathon reference build, not a service."
   parentProject: null
   relatedProjects:
     - fates
