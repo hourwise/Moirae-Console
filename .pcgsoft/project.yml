@@ -1,0 +1,39 @@
+# PCGsoft portfolio manifest — proposal data only.
+#
+# This file proposes project-owned metadata for the PCGsoft portfolio. It grants
+# nothing and publishes nothing: the canonical, human-approved record for this
+# project lives in PCGsoft's own site repository, and no field here overrides
+# it. Review it at milestones, releases and material capability or status
+# changes, never for routine commits.
+#
+# Safe YAML subset only (the site's parser rejects anchors, tags, aliases and
+# multi-line values), schema version 2, at most 24 KB, and never a hostname, IP
+# address, path, username, credential, private repository detail, task content,
+# log or dashboard URL. Drafted 2026-11-28 from this repository and the
+# canonical record; nothing here has been applied to that record.
+schemaVersion: 2
+project:
+  slug: moirae-console
+  name: Moirae Console
+  category: open-source
+  status: complete
+  statusLabel: Completed hackathon reference implementation
+  summary: "A demonstration web console that makes the boundary around an AI agent visible to a person: each request is shown as allowed, held for someone's approval, or refused, and the outcome is recorded. It is a completed hackathon reference build, so it demonstrates the pattern on one fixed document rather than offering a service."
+  parentProject: null
+  relatedProjects:
+    - fates
+    - ananke
+    - runtime-contracts
+    - moirae-code
+    - fates-integration
+  lastReviewed: 2026-11-28
+repository:
+  role: primary
+web:
+  state: none
+  urls: []
+publication:
+  eligible: false
+  notes: Requires explicit PCGsoft review.
+activity:
+  enabled: false
